@@ -1,0 +1,22 @@
+a href=httpsdeeganmassacre.github.ioDeeganMassacreAnimations.html
+h1 style=colorLimeAnimationsh1
+a
+
+a href=httpsdeeganmassacre.github.ioDeeganMassacreComics.html
+h1 style=colorLimeComicsh1
+a
+
+h1 style=colorLimeComing Soonh1
+
+a href=httpsdeeganmassacre.github.ioDeeganMassacrenews.html
+h1 style=colorBlueNewsh1
+a
+
+a href=httpsdeeganmassacre.github.ioDeeganMassacreother stuffs.html
+h1 style=colorLimeOther Stuffh1
+a
+
+
+img src=Logo.png alt=Dee Vector Logo.png
+html
+body style=background-color black;  h1 style=colorLimeDeeganMassacre.com a website created by me Deegan to share animations comics and more this website is based off of old newgrounds and old 90s websites all for entertainment purposes site created august first 2024h1
